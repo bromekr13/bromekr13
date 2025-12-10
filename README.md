@@ -1,16 +1,11 @@
 ## Hi there 👋
-
-<!--
-**bromekr13/bromekr13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Меня зовут Бродовиков Матвей Александрович
+Моя желаемая должность: Стажер-Программист
+Мои навыки: Несколько языков программирования, Компьютер разные гаджеты для выхода в интернет, Разные программы и приложения для создания кода 
+Среднее образование, сейчас получаю высшее образование
+Мои проекты: 
+Мои доп. навыки: Английский и Русский
+Мое хобби это занятия спортом
+Мои контакты: Вконтакте https://vk.com/mekr13
+Телеграм @Mekr13
+ 
